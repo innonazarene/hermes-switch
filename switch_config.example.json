@@ -1,0 +1,7 @@
+{
+  "keep_paused": ["<cron job id that must stay paused>"],
+  "roots": ["~/.hermes/scripts", "~/.hermes/cache/scratch", "~/my-pipelines"],
+  "launch_agents": ["com.example.my-scraper"],
+  "keep_agents": ["com.example.important-daemon"],
+  "exclude_regex": "my-db-server|ollama"
+}
